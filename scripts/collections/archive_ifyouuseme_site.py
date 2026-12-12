@@ -24,10 +24,8 @@ USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0 Safari/537.36"
 )
-DEFAULT_BASE_DIR = Path(
-    "/Users/scottwilliams/Development/_02_platforms/pipeline-documents/"
-    "data/input/stephen/ifyouuseme.ai"
-)
+REPO_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_BASE_DIR = REPO_ROOT / "data/input/stephen/ifyouuseme.ai"
 HOME_URL = "https://ifyouuseme.ai/"
 SITE_UPDATES_URL = "https://ifyouuseme.ai/site-updates"
 ROBOTS_URL = "https://ifyouuseme.ai/robots.txt"

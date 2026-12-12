@@ -12,14 +12,9 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 
-DEFAULT_INPUT_ROOT = Path(
-    "/Users/scottwilliams/Development/_02_platforms/pipeline-documents/"
-    "data/input/stephen/sjtylr.net"
-)
-DEFAULT_OUTPUT_ROOT = Path(
-    "/Users/scottwilliams/Development/_02_platforms/pipeline-documents/"
-    "data/output/stephen/sjtylr.net"
-)
+REPO_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_INPUT_ROOT = REPO_ROOT / "data/input/stephen/sjtylr.net"
+DEFAULT_OUTPUT_ROOT = REPO_ROOT / "data/output/stephen/sjtylr.net"
 CURATED_SECTIONS = {
     "Inquiry & Learning",
     "International-Mindedness and Global Engagement (IMaGE)",

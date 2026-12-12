@@ -261,6 +261,9 @@ def main() -> int:
     spec = json.loads(args.spec.read_text(encoding="utf-8"))
     source_dir = Path(spec["source_dir"])
     output_dir = Path(spec["output_dir"])
+    # Only the bundled spec uses the checkout as its base. Custom specs keep cwd semantics.
+    if args.spec.resolve() == DEFAULT_SPEC:
+        output_dir = REPO_ROOT / output_dir
     if not source_dir.is_dir():
         raise FileNotFoundError(f"Source directory not found: {source_dir}")
 

@@ -1,7 +1,7 @@
 {
   "collection_id": "pxes-ilt-2026-08-17-sticky-evidence",
   "source_dir": "/Users/scottwilliams/Development/_02_platforms/session_planner/sessions/pxes-ilt-purpose-norms-aug17-24/evidence/2026-08-17-session-capture/originals",
-  "output_dir": "/Users/scottwilliams/Development/_02_platforms/pipeline-documents/data/output/collections/pxes-ilt-2026-08-17-sticky-evidence",
+  "output_dir": "data/output/collections/pxes-ilt-2026-08-17-sticky-evidence",
   "photos": [
     {"file": "IMG_3969.JPG", "role": "session_context"},
     {"file": "IMG_3970.JPG", "role": "whole_board_state_and_open_discussion"},

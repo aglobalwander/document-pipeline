@@ -26,10 +26,8 @@ USER_AGENT = (
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
     "AppleWebKit/537.36 (KHTML, like Gecko) Chrome/135.0 Safari/537.36"
 )
-DEFAULT_BASE_DIR = Path(
-    "/Users/scottwilliams/Development/_02_platforms/pipeline-documents/"
-    "data/input/stephen/sjtylr.net"
-)
+REPO_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_BASE_DIR = REPO_ROOT / "data/input/stephen/sjtylr.net"
 ABOUT_URL = "https://sjtylr.net/about/"
 ROBOTS_URL = "https://sjtylr.net/robots.txt"
 SITEMAP_URL = "https://sjtylr.net/sitemap.xml"

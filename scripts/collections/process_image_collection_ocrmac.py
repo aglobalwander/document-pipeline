@@ -16,13 +16,9 @@ from ocrmac.ocrmac import text_from_image
 from doc_processing.utils.file_utils import sha256_file
 
 
-DEFAULT_INPUT_DIR = Path(
-    "/Users/scottwilliams/Development/_02_platforms/pipeline-documents/data/input/images"
-)
-DEFAULT_OUTPUT_DIR = Path(
-    "/Users/scottwilliams/Development/_02_platforms/pipeline-documents/"
-    "data/output/collections/islc-module-2-images"
-)
+REPO_ROOT = Path(__file__).resolve().parents[2]
+DEFAULT_INPUT_DIR = REPO_ROOT / "data/input/images"
+DEFAULT_OUTPUT_DIR = REPO_ROOT / "data/output/collections/islc-module-2-images"
 
 
 @dataclass
